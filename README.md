@@ -39,10 +39,10 @@
 
 * **Ciberseguridad:** Zero Trust, telemetría (MDR), Migración (PQC) y QKD.
 * **Aeronáutica:** Aterrizaje (eVTOL), VTOL/STOVL y plataformas HAPS (LTA y HTA).
-* **Mecánica:** Motor EcoBoost® V6 birurbo y Terrain Management System™.
+* **Mecánica:** Motor EcoBoost® V6 biturbo y Terrain Management System™.
 * **Telecomunicaciones:** Satelitales LEO, radares SAR y redes de banda ancha.
 * **Supervivencia:** Operación Descentralizada y Arquitectura Offline-First.
-* **Firts AID:** HEAT (Hostile Environment Awareness Training) y Tácticas (TCCC).
+* **First Aid:** HEAT (Hostile Environment Awareness Training) y Tácticas (TCCC).
 * **Hermetismo:** Reserva estratégica de información y el dominio lógico-científico.
 
 
