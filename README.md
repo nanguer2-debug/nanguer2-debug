@@ -92,7 +92,7 @@
 <a href="https://www.youtube.com/watch?v=b3O4J_CLlxE" target="_blank">
   <img src="https://img.youtube.com/vi/yNAFtADhzss/0.jpg" alt="Miniatura del video" width="24%">
 </a>
-<a href="https://www.youtube.com/watch?v=HRCfnvxpYP8" target="_blank">
+<a href="https://www.youtube.com/watch?v=7WascwhF86E" target="_blank">
   <img src="https://img.youtube.com/vi/9g_2B1Ji_CI/0.jpg" alt="Miniatura del video" width="24%">
 </a>
 
